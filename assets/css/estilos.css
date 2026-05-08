@@ -1,0 +1,51 @@
+/* Aqui agregare los estilos que llevara mi proyecto de la pagina, como hover effects o tamañano de letra, tipo de letra etc */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+* {
+    scrollbar-color: rgb(255 125 18) rgb(33, 33, 33);
+}
+
+h5 {
+    color: rgb(255 125 18)
+}
+
+.btn-primary {
+    background-color: rgb(255 125 18);
+    border-color: rgb(255 125 18);
+    color: white;
+    --bs-btn-hover-bg: rgb(201, 93, 4);
+    --bs-btn-hover-border-color: rgb(201, 93, 4);
+}
+
+.btn-warning {
+    background-color: rgb(255 125 18);
+    border-color: rgb(255 125 18);
+}
+
+.btn-warning :hover {
+    background-color: rgb(255, 206, 116);
+}
+
+.navbar-brand {
+    color: rgb(255 125 18);
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.637);
+    border-radius: 15px;
+}
+
+#resultados img {
+    margin-top: 15px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px black;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+#resultados img:hover {
+    transform: translateY(-18px);
+    box-shadow: 0 6px 15px rgba(255, 95, 3, 0.473);
+}
